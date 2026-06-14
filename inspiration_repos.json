@@ -1,0 +1,37 @@
+[
+  {
+    "name": "skywa1ker15/Support_Ticket_Classification",
+    "url": "https://github.com/skywa1ker15/Support_Ticket_Classification",
+    "description": "Support Ticket Classification (NLP) Automates support ticket categorization and priority tagging (high/medium/low) using Python and NLP (NLTK/spaCy, Scikit-learn). Improves response speed and support workflow efficiency. \ud83d\udce9\u26a1",
+    "stars": 0,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "mohammedsaif786/FUTURE_ML_02",
+    "url": "https://github.com/mohammedsaif786/FUTURE_ML_02",
+    "description": "NLP-based support ticket classification system built using Python and Scikit-learn.",
+    "stars": 0,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "trisha2435/ai-customer-support-automation",
+    "url": "https://github.com/trisha2435/ai-customer-support-automation",
+    "description": "LLM-powered support automation | 45K tickets | NLP intent classification, sentiment analysis, auto-resolution scoring | Python & scikit-learn",
+    "stars": 0,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "Neekhil-Raj/Customer-Support-Ticket-Classification-Pipeline",
+    "url": "https://github.com/Neekhil-Raj/Customer-Support-Ticket-Classification-Pipeline",
+    "description": "End-to-end ML pipeline for automated customer support ticket classification using Python, Spark, and SQL. Features ETL, NLP preprocessing (spaCy, NLTK), model training (Scikit\u2011learn, TensorFlow), MLflow experiment tracking, Airflow orchestration, ONNX optimization, RAG\u2011powered LLM responses, and Dockerized AWS deployment.",
+    "stars": 0,
+    "license": "NOASSERTION"
+  },
+  {
+    "name": "bogulachaitanya/FUTURE_ML_02",
+    "url": "https://github.com/bogulachaitanya/FUTURE_ML_02",
+    "description": "\ud83d\ude80Task : Support Ticket Classification as part of my Machine Learning Internship at Future Interns. Developed an NLP-based ticket classification system using Python and Scikit-Learn to automatically categorize customer support requests into Billing, Account, and Technical issues. #MachineLearning #Python #NLP",
+    "stars": 0,
+    "license": "NOASSERTION"
+  }
+]
